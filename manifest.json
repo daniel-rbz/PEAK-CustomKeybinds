@@ -1,0 +1,7 @@
+{
+  "name": "Custom_Keybinds",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Enables the ability to add custom keybinds to your actions!",
+  "dependencies": ["BepInEx-BepInExPack_PEAK-5.4.2403"]
+}
